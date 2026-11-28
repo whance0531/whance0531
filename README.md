@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1>Hi, I'm William,
 
-<!--
-**whance0531/whance0531** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>👨‍💻 IT Projects:</h2>
 
-Here are some ideas to get you started:
+- <b>Laptop repair</b>
+  - Home server repair and upgrade
+  - Surface pro 11 repair
+  - HP repair
+- <b>Python</b>
+  - Not so bad USB
+- <b>Server<b>
+  - Home Media Server
+  - NAS attatchment
+  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2> 🤳 Connect with me:</h2>
+[Email]: wdavidshaffer@gmail.com
+[linkedin]: 
