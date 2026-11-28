@@ -3,7 +3,7 @@
 <h2>👨‍💻 IT Projects:</h2>
 
 - <b>Laptop repair</b>
-  - Home server repair and upgrade
+  - [Home server repair and upgrade](https://github.com/whance0531/Home-server-repair-and-upgrade/tree/main)
   - Surface pro 11 repair
   - HP repair
 - <b>Python</b>
