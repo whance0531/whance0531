@@ -5,7 +5,7 @@
 - <b>Laptop repair</b>
   - [Home server repair and upgrade](https://github.com/whance0531/Home-server-repair-and-upgrade/tree/main)
   - [Surface pro 11 repair](https://github.com/whance0531/Surface-Pro-11-repair/tree/main)
-  - HP repair
+  - [HP repair](https://github.com/whance0531/Hp-repair/tree/main)
 - <b>Python</b>
   - Not so bad USB
 - <b>Server<b>
