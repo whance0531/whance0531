@@ -7,7 +7,7 @@
   - [Surface pro 11 repair](https://github.com/whance0531/Surface-Pro-11-repair/tree/main)
   - [HP repair](https://github.com/whance0531/Hp-repair/tree/main)
 - <b>Python</b>
-  - Not so bad USB
+  - [Not so bad USB](https://github.com/whance0531/Not-So-Bad-USB/tree/main)
 - <b>Server<b>
   - Home Media Server
   - NAS attatchment
