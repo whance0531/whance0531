@@ -12,7 +12,9 @@
   - Home Media Server
   - NAS attatchment
   
+### Certifications
+[CompTIA A+](https://www.credly.com/badges/15141315-e4a9-4f14-ab7e-52b8b896e0b1/public_url)
+
 
 <h2> 🤳 Connect with me:</h2>
 [Email]: wdavidshaffer@gmail.com
-[linkedin]: 
