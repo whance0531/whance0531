@@ -9,7 +9,7 @@
 - <b>Python</b>
   - [Not so bad USB](https://github.com/whance0531/Not-So-Bad-USB/tree/main)
 - <b>Server<b>
-  - Home Media Server
+  - [Home Media Server](https://github.com/whance0531/Home-Media-Server/tree/main)
   - NAS attatchment
   
 ### Certifications
